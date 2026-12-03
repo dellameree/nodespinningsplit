@@ -34,16 +34,30 @@ void merge_text() {
     (void)joined;
 }
 
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
+void cube_value() {
+    int x = 7;
+    int cube = x * x * x;
+    (void)cube;
+}
+
 extern "C" int golden_kite();
-extern "C" void bright_crescent();
-extern "C" void misty_thicket();
+extern "C" void brisk_spruce();
+extern "C" void amber_cove();
 
 int main() {
     count_bits();
     is_palindrome();
     sum_evens();
     merge_text();
-    bright_crescent();
-    misty_thicket();
+    double_value();
+    cube_value();
+    brisk_spruce();
+    amber_cove();
     return golden_kite();
 }
