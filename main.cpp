@@ -46,9 +46,23 @@ void cube_value() {
     (void)cube;
 }
 
+void arithmetic_sum() {
+    int first = 3, diff = 4, count = 9;
+    int last = first + diff * (count - 1);
+    int total = (first + last) * count / 2;
+    (void)total;
+}
+
+void mod_cycle() {
+    int acc = 0;
+    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
+    (void)acc;
+}
+
 extern "C" int golden_kite();
-extern "C" void brisk_spruce();
-extern "C" void amber_cove();
+extern "C" void clever_ember();
+extern "C" void eager_vale();
+extern "C" void serene_vale();
 
 int main() {
     count_bits();
@@ -57,7 +71,10 @@ int main() {
     merge_text();
     double_value();
     cube_value();
-    brisk_spruce();
-    amber_cove();
+    arithmetic_sum();
+    mod_cycle();
+    clever_ember();
+    eager_vale();
+    serene_vale();
     return golden_kite();
 }
